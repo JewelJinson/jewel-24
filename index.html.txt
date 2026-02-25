@@ -1,0 +1,19 @@
+<html>
+<head>
+<style>
+p{color:black;font-family: arial;border:dashed;padding-top:150px;padding-right:
+ 150px;padding-bottom: 150px;padding-left: 150px;   
+}
+
+</style>
+
+</head>
+
+<body>
+<p>a paragraph is a serious of sentence that are organized and coherent,and are all related to a single topic.almost every piece of writing you do that is longer than a few sentences
+    shouldbe organized into paragraphs.this is because paragraphs show a reader where the subdivisions of an essy begin and end ,and thus help the reader see the organization of the essay and grasp its main points.
+     </p>
+
+</body>
+
+</html>
