@@ -1,0 +1,15 @@
+html>
+<head>
+ <style>
+body{background-color:#0000ff;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGhR1SKARHzb4jUpFuZ7W0qEmFVwPbSW9mzg&s");
+
+    background-position: center;
+    background-attachment: scroll;}
+
+ </style>
+ </head>
+ <body>
+ <h1>Welcome to my website</h1> 
+ </body>
+ <html>
